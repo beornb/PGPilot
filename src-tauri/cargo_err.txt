@@ -1,0 +1,57 @@
+﻿cargo :     Checking app 
+v0.1.0 (D:\Projects\personal\P
+GPilot\src-tauri)
+At line:1 char:1
++ cargo check 2>&1 | Out-File 
+-Encoding utf8 cargo_err.txt
++ ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : 
+    NotSpecified: (    Check  
+  ing ap...ilot\src-tauri):   
+ String) [], RemoteExcepti    
+on
+    + FullyQualifiedErrorId : 
+    NativeCommandError
+ 
+error: proc macro panicked
+  --> src\main.rs:24:14
+   |
+24 |         .run(tauri::gener
+ate_context!())
+   |              
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: message: The 
+`distDir` configuration is 
+set to `"../dist"` but this 
+path doesn't exist
+
+warning: unused import: 
+`Deserialize`
+ --> src\queries.rs:1:13
+  |
+1 | use serde::{Deserialize, 
+Serialize};
+  |             ^^^^^^^^^^^
+  |
+  = note: 
+`#[warn(unused_imports)]` 
+(part of `#[warn(unused)]`) 
+on by default
+
+warning: unused import: 
+`TypeInfo`
+ --> src\queries.rs:3:35
+  |
+3 | use sqlx::{Column, 
+Executor, Row, TypeInfo, 
+ValueRef};
+  |                           
+        ^^^^^^^^
+
+warning: `app` (bin "app") 
+generated 2 warnings
+error: could not compile 
+`app` (bin "app") due to 1 
+previous error; 2 warnings 
+emitted

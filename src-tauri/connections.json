@@ -1,0 +1,14 @@
+[
+  {
+    "id": "4a3b1f25-e52c-4efd-be47-338181298ef5",
+    "config": {
+      "name": "Morpher Dev",
+      "host": "localhost",
+      "port": 5033,
+      "user": "MorpherApp",
+      "password": "B*8FH8Tc8eNX7slvEHLu",
+      "database": "Morpher"
+    },
+    "connected": true
+  }
+]
